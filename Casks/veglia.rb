@@ -19,7 +19,7 @@ cask "veglia" do
   ]
 
   caveats <<~EOS
-    Veglia is not notarized. Homebrew installs it without the quarantine flag, so it opens
-    without the "unidentified developer" dialog.
+    Veglia is not notarized, so macOS blocks its first launch. Open it once, then allow it in
+    System Settings > Privacy & Security > Open Anyway.
   EOS
 end
